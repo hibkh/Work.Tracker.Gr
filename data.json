@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T06:05:01.027Z",
+  "exportedAt": "2026-12-14T15:20:05.250Z",
   "entries": [
     {
       "date": "2026-07-01",
@@ -1740,12 +1740,12 @@
     {
       "date": "2026-12-14",
       "start": "07:00",
-      "end": "15:00",
-      "brk": 30,
+      "end": "16:00",
+      "brk": 60,
       "type": "work",
       "note": "",
-      "hrs": 7.5,
-      "pay": 112.5,
+      "hrs": 8,
+      "pay": 120,
       "company": "معمل لحوم 🐮🐑🌆",
       "branch": "Brogstadt",
       "shiftType": "day",
@@ -1755,7 +1755,7 @@
       "containers": [],
       "ctMode": "",
       "ctHrs": 0,
-      "regHrs": 7.5
+      "regHrs": 8
     }
   ],
   "settings": {
