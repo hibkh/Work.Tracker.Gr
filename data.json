@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-16T07:02:40.405Z",
+  "exportedAt": "2026-12-16T16:36:00.269Z",
   "entries": [
     {
       "date": "2026-07-01",
@@ -1971,6 +1971,10 @@
       "paid": true,
       "amount": 120
     },
+    "2026-11-27": {
+      "paid": true,
+      "amount": 120
+    },
     "2026-09-04": {
       "paid": true,
       "amount": 120
@@ -1982,6 +1986,10 @@
     "2026-10-30": {
       "paid": true,
       "amount": 120
+    },
+    "2026-11-13": {
+      "paid": true,
+      "amount": 124.95
     },
     "2026-09-10": {
       "paid": true,
@@ -2008,8 +2016,8 @@
       "amount": 118.8
     },
     "2026-11-09": {
-      "paid": false,
-      "amount": 0
+      "paid": true,
+      "amount": 160
     },
     "2026-10-29": {
       "paid": true,
@@ -2020,8 +2028,8 @@
       "amount": 160
     },
     "2026-11-06": {
-      "paid": false,
-      "amount": 0
+      "paid": true,
+      "amount": 120
     },
     "2026-09-09": {
       "paid": true,
@@ -2030,6 +2038,10 @@
     "2026-10-19": {
       "paid": true,
       "amount": 120
+    },
+    "2026-11-04": {
+      "paid": true,
+      "amount": 150
     },
     "2026-10-21": {
       "paid": true,
@@ -2051,6 +2063,10 @@
       "paid": true,
       "amount": 140
     },
+    "2026-11-05": {
+      "paid": true,
+      "amount": 135
+    },
     "2026-10-13": {
       "paid": true,
       "amount": 120
@@ -2068,6 +2084,10 @@
       "amount": 120
     },
     "2026-09-18": {
+      "paid": true,
+      "amount": 120
+    },
+    "2026-11-25": {
       "paid": true,
       "amount": 120
     },
@@ -2090,6 +2110,14 @@
     "2026-07-09": {
       "paid": true,
       "amount": 0
+    },
+    "2026-11-23": {
+      "paid": true,
+      "amount": 75
+    },
+    "2026-11-17": {
+      "paid": true,
+      "amount": 220
     },
     "2026-10-08": {
       "paid": true,
@@ -2147,9 +2175,21 @@
       "paid": true,
       "amount": 120
     },
+    "2026-11-12": {
+      "paid": true,
+      "amount": 120
+    },
     "2026-07-14": {
       "paid": true,
       "amount": 0
+    },
+    "2026-11-26": {
+      "paid": true,
+      "amount": 120
+    },
+    "2026-11-30": {
+      "paid": true,
+      "amount": 120
     },
     "2026-07-13": {
       "paid": true,
@@ -2164,6 +2204,10 @@
       "amount": 120
     },
     "2026-10-02": {
+      "paid": true,
+      "amount": 120
+    },
+    "2026-11-20": {
       "paid": true,
       "amount": 120
     },
@@ -2199,6 +2243,10 @@
       "paid": true,
       "amount": 135
     },
+    "2026-11-11": {
+      "paid": true,
+      "amount": 120
+    },
     "2026-08-25": {
       "paid": true,
       "amount": 120
@@ -2222,6 +2270,10 @@
     "2026-09-28": {
       "paid": true,
       "amount": 120
+    },
+    "2026-11-02": {
+      "paid": true,
+      "amount": 135
     },
     "2026-10-09": {
       "paid": true,
@@ -2251,6 +2303,10 @@
       "paid": true,
       "amount": 0
     },
+    "2026-11-03": {
+      "paid": true,
+      "amount": 150
+    },
     "2026-08-04": {
       "paid": true,
       "amount": 192.5
@@ -2263,9 +2319,21 @@
       "paid": true,
       "amount": 120
     },
+    "2026-11-18": {
+      "paid": true,
+      "amount": 182.55
+    },
     "2026-07-16": {
       "paid": true,
       "amount": 0
+    },
+    "2026-11-10": {
+      "paid": true,
+      "amount": 120
+    },
+    "2026-11-24": {
+      "paid": true,
+      "amount": 120
     }
   },
   "other": {}
