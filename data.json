@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-16T16:36:00.269Z",
+  "exportedAt": "2026-12-19T11:16:59.096Z",
   "entries": [
     {
       "date": "2026-07-01",
@@ -1776,6 +1776,26 @@
       "ctMode": "",
       "ctHrs": 0,
       "regHrs": 8
+    },
+    {
+      "date": "2026-12-18",
+      "start": "06:30",
+      "end": "16:06",
+      "brk": 30,
+      "type": "work",
+      "note": "",
+      "hrs": 9.1,
+      "pay": 136.5,
+      "company": "معمل لحوم 🐮🐑🌆",
+      "branch": "Boilingstadt",
+      "shiftType": "day",
+      "extraTask": "",
+      "extraAmount": 0,
+      "extraQty": 0,
+      "containers": [],
+      "ctMode": "",
+      "ctHrs": 0,
+      "regHrs": 9.1
     }
   ],
   "settings": {
@@ -1979,6 +1999,10 @@
       "paid": true,
       "amount": 120
     },
+    "2026-11-13": {
+      "paid": true,
+      "amount": 124.95
+    },
     "2026-09-14": {
       "paid": true,
       "amount": 195
@@ -1987,9 +2011,9 @@
       "paid": true,
       "amount": 120
     },
-    "2026-11-13": {
+    "2026-11-17": {
       "paid": true,
-      "amount": 124.95
+      "amount": 220
     },
     "2026-09-10": {
       "paid": true,
@@ -2022,6 +2046,10 @@
     "2026-10-29": {
       "paid": true,
       "amount": 202.5
+    },
+    "2026-11-05": {
+      "paid": true,
+      "amount": 135
     },
     "2026-08-07": {
       "paid": true,
@@ -2062,10 +2090,6 @@
     "2026-08-14": {
       "paid": true,
       "amount": 140
-    },
-    "2026-11-05": {
-      "paid": true,
-      "amount": 135
     },
     "2026-10-13": {
       "paid": true,
@@ -2114,10 +2138,6 @@
     "2026-11-23": {
       "paid": true,
       "amount": 75
-    },
-    "2026-11-17": {
-      "paid": true,
-      "amount": 220
     },
     "2026-10-08": {
       "paid": true,
