@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-24T07:14:59.225Z",
+  "exportedAt": "2026-12-24T07:15:44.123Z",
   "entries": [
     {
       "date": "2026-07-01",
@@ -1820,12 +1820,12 @@
     {
       "date": "2026-12-23",
       "start": "15:00",
-      "end": "12:00",
+      "end": "00:00",
       "brk": 30,
       "type": "work",
       "note": "",
-      "hrs": 20.5,
-      "pay": 307.5,
+      "hrs": 8.5,
+      "pay": 127.5,
       "company": "معمل لحوم 🐮🐑🌆",
       "branch": "Boilingstadt",
       "shiftType": "night",
@@ -1835,7 +1835,7 @@
       "containers": [],
       "ctMode": "",
       "ctHrs": 0,
-      "regHrs": 20.5
+      "regHrs": 8.5
     }
   ],
   "settings": {
